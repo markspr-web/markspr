@@ -113,6 +113,7 @@ export default function Events() {
                       {e.title}
                     </span>
                     <span className="col-span-10 col-start-4 text-xs uppercase tracking-[0.16em] text-slate sm:col-span-3 sm:col-start-auto">
+                      {e.dateLabel && <span className="mb-1 block font-semibold text-navy">{e.dateLabel}</span>}
                       {e.tag}
                     </span>
                     <span className="hidden justify-end sm:col-span-1 sm:flex">
@@ -129,7 +130,7 @@ export default function Events() {
 
           <p className="mt-10 max-w-xl text-sm leading-relaxed text-slate">
             Event names and photography are drawn from Marks Media Communication’s public record.
-            Dates will be added by the client. Read about our{' '}
+            See individual event pages for available dates and further details. Read about our{' '}
             <Link to="/services/event-management" className="text-blue underline-offset-4 hover:underline">
               event management
             </Link>{' '}

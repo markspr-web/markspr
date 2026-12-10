@@ -30,16 +30,18 @@ export default function EventDetail() {
     <>
       <Seo
         title={`${event.seoTitle || event.title} | Marks Media Communication`}
-        description={`${event.title} — part of the work of ${company.name}, a public relations and advertising agency in Hyderabad. Category: ${event.tag}.`}
+        description={event.seoDescription || `${event.title} — part of the work of ${company.name}, a public relations and advertising agency in Hyderabad. Category: ${event.tag}.`}
         path={path}
-        keywords={`${event.tag}, ${event.title}, event management agency Hyderabad, PR agency events`}
+        keywords={event.seoKeywords || `${event.tag}, ${event.title}, event management agency Hyderabad, PR agency events`}
         type="article"
         schema={[
           breadcrumbSchema(crumbs),
           {
             '@type': 'Event',
             name: event.title,
-            description: `${event.title}. Category: ${event.tag}.`,
+            description: event.seoDescription || `${event.title}. Category: ${event.tag}.`,
+            ...(event.startDate ? { startDate: event.startDate } : {}),
+            ...(event.endDate ? { endDate: event.endDate } : {}),
             ...(photo ? { image: `${siteUrl}${photo}` } : {}),
             organizer: { '@id': `${siteUrl}/#organization` },
             eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
@@ -56,7 +58,7 @@ export default function EventDetail() {
         label="Events"
         breadcrumbs={crumbs}
         titleLines={[event.title]}
-        intro={`This event is part of the public record of work of ${company.name}. Category: ${event.tag}.`}
+        intro={`This event is part of the public record of work of ${company.name}.${event.dateLabel ? ` Scheduled for ${event.dateLabel}.` : ''} Category: ${event.tag}.`}
       />
 
       <section className="bg-white">
@@ -71,6 +73,14 @@ export default function EventDetail() {
                       {event.tag}
                     </dd>
                   </div>
+                  {event.dateLabel && (
+                    <div>
+                      <dt className="eyebrow text-slate">Date</dt>
+                      <dd className="mt-2 font-display text-lg font-bold uppercase tracking-tightest text-navy">
+                        {event.dateLabel}
+                      </dd>
+                    </div>
+                  )}
                   {service && (
                     <div>
                       <dt className="eyebrow text-slate">Related service</dt>
@@ -129,7 +139,7 @@ export default function EventDetail() {
               <Reveal delay={0.1} className="mt-8 text-sm leading-relaxed text-slate">
                 <p>
                   Event names and photography are drawn from {company.name}’s public record.
-                  Dates and further detail will be added by the client. See the full{' '}
+                  Further details will be added by the client. See the full{' '}
                   <Link to="/events" className="text-blue underline-offset-4 hover:underline">
                     events archive
                   </Link>{' '}
