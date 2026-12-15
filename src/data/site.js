@@ -249,20 +249,6 @@ export const publicRelations = {
 // filter chips on /events. `related` links to a service slug.
 export const events = [
   {
-    slug: 'hi-life-jewels-december-2026',
-    title: 'Hi Life Jewels',
-    seoTitle: 'Hi Life Jewels, Dec 11–13, 2026',
-    seoDescription:
-      'Hi Life Jewels exhibition in Hyderabad, December 11–13, 2026, managed by Marks Media Communication. Explore event photography and the agency’s event management work.',
-    seoKeywords:
-      'Hi Life Jewels, Hi Life Jewels Hyderabad, jewellery exhibition Hyderabad December 2026, event management Hyderabad, Marks Media Communication',
-    dateLabel: '11–13 December 2026',
-    startDate: '2026-12-11',
-    endDate: '2026-12-13',
-    tag: 'Event Management',
-    related: 'event-management',
-  },
-  {
     slug: 'navtha-silks',
     title: 'Navtha Silks',
     seoTitle: 'Navtha Silks Store Launch',
@@ -271,6 +257,28 @@ export const events = [
     seoKeywords:
       'Navtha Silks event, Navtha Silks store launch, store launch Hyderabad, textile store launch, event management, Marks Media Communication',
     tag: 'Store Launch',
+    related: 'event-management',
+  },
+  {
+    slug: 'asia-jewels-show-hyderabad-2026',
+    title: 'Asia Jewels Show Hyderabad 2026',
+    seoTitle: 'Asia Jewels Show Hyderabad 2026',
+    seoDescription:
+      'Asia Jewels Show Hyderabad 2026, featured in Marks Media Communication’s event portfolio. View event photography and learn about the agency’s event management work.',
+    seoKeywords:
+      'Asia Jewels Show Hyderabad 2026, Asia Jewels event Hyderabad, jewellery exhibition Hyderabad, event management Hyderabad, Marks Media Communication',
+    tag: 'Event Management',
+    related: 'event-management',
+  },
+  {
+    slug: 'hi-life-jewels-december-2026',
+    title: 'Hi Life Jewels',
+    seoTitle: 'Hi Life Jewels, Dec 11–13, 2026',
+    seoDescription:
+      'Hi Life Jewels exhibition in Hyderabad, December 11–13, 2026, managed by Marks Media Communication. Explore event photography and the agency’s event management work.',
+    seoKeywords:
+      'Hi Life Jewels, Hi Life Jewels Hyderabad, jewellery exhibition Hyderabad December 2026, event management Hyderabad, Marks Media Communication',
+    tag: 'Event Management',
     related: 'event-management',
   },
   {
@@ -451,11 +459,11 @@ export const seo = {
       'public relations agency Hyderabad, PR agency in Hyderabad, PR agency South India, media relations, media monitoring, press release, crisis management, corporate PR Hyderabad',
   },
   events: {
-    title: 'Events in Hyderabad | Hi Life Jewels & Navtha Silks | Marks Media',
+    title: 'Events in Hyderabad | Asia Jewels, Hi Life & Navtha Silks | Marks Media',
     description:
-      'Product launches, exhibitions, store launches, celebrity appearances and award ceremonies managed by Marks Media Communication in Hyderabad, including Hi Life Jewels on December 11–13, 2026 and the Navtha Silks store launch.',
+      'Product launches, exhibitions, store launches, celebrity appearances and award ceremonies managed by Marks Media Communication in Hyderabad, including Asia Jewels Show Hyderabad 2026, Hi Life Jewels on December 11–13, 2026 and the Navtha Silks store launch.',
     keywords:
-      'Hi Life Jewels Hyderabad December 2026, Navtha Silks store launch, store launch Hyderabad, event management agency Hyderabad, product launch, celebrity appearances, award ceremonies',
+      'Asia Jewels Show Hyderabad 2026, Hi Life Jewels Hyderabad December 2026, Navtha Silks store launch, store launch Hyderabad, event management agency Hyderabad, product launch, celebrity appearances, award ceremonies',
   },
   network: {
     title: 'Our Network | Media, Industry & Celebrity Relationships',
