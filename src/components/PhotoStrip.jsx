@@ -1,6 +1,8 @@
 import { useRef } from 'react'
 import { m, useReducedMotion, useScroll, useTransform } from 'framer-motion'
-import { galleryPhoto } from '../data/galleryPhotos'
+import { galleryPhoto, galleryPhotoDimensions } from '../data/galleryPhotos'
+import { eventPhotoDimensions } from '../data/eventPhotos'
+import { servicePhotoDimensions } from '../data/servicePhotos'
 import Reveal from './Reveal'
 import ImageReveal from './ImageReveal'
 import { useMotionTier } from '../hooks/useMotionTier'
@@ -29,6 +31,14 @@ function ParallaxLayer({ children, className }) {
 }
 
 function PhotoTile({ it, i, aspect, isHero }) {
+  const dimensions =
+    it.width && it.height
+      ? { width: it.width, height: it.height }
+      : galleryPhotoDimensions(it.slug).width
+        ? galleryPhotoDimensions(it.slug)
+        : eventPhotoDimensions(it.slug).width
+          ? eventPhotoDimensions(it.slug)
+          : servicePhotoDimensions(it.slug)
   const frameClass = `overflow-hidden ${aspect} ${isHero ? 'max-sm:aspect-[16/9]' : ''}`
   const img = (
     <img
@@ -36,6 +46,7 @@ function PhotoTile({ it, i, aspect, isHero }) {
       alt={it.alt}
       loading="lazy"
       decoding="async"
+      {...dimensions}
       style={{ objectPosition: it.pos ?? '50% 20%' }}
       className="block h-full w-full object-cover transition-transform duration-700 ease-out will-change-transform group-hover:scale-[1.05] motion-reduce:transition-none"
     />

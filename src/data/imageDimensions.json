@@ -1,0 +1,494 @@
+{
+  "../assets/clients/manepally.png": {
+    "width": 220,
+    "height": 220
+  },
+  "../assets/clients/hijs.png": {
+    "width": 250,
+    "height": 177
+  },
+  "../assets/clients/guru-nanak.png": {
+    "width": 259,
+    "height": 180
+  },
+  "../assets/clients/mandira.png": {
+    "width": 760,
+    "height": 195
+  },
+  "../assets/clients/cream-stone.png": {
+    "width": 594,
+    "height": 220
+  },
+  "../assets/clients/karachi-bakery.png": {
+    "width": 181,
+    "height": 139
+  },
+  "../assets/clients/petfolk.png": {
+    "width": 1080,
+    "height": 309
+  },
+  "../assets/clients/vishal-peripherals.png": {
+    "width": 400,
+    "height": 102
+  },
+  "../assets/clients/femina-miss-india.jpeg": {
+    "width": 249,
+    "height": 146
+  },
+  "../assets/clients/vibrant.png": {
+    "width": 1920,
+    "height": 1080
+  },
+  "../assets/clients/neerus.png": {
+    "width": 479,
+    "height": 220
+  },
+  "../assets/clients/gym.webp": {
+    "width": 709,
+    "height": 100
+  },
+  "../assets/clients/narsingh.jpeg": {
+    "width": 400,
+    "height": 400
+  },
+  "../assets/clients/hilife.png": {
+    "width": 328,
+    "height": 220
+  },
+  "../assets/clients/bajaj.png": {
+    "width": 550,
+    "height": 220
+  },
+  "../assets/clients/asia-jewel-show.jpeg": {
+    "width": 397,
+    "height": 237
+  },
+  "../assets/clients/nissan.png": {
+    "width": 488,
+    "height": 409
+  },
+  "../assets/clients/mg.webp": {
+    "width": 169,
+    "height": 169
+  },
+  "../assets/gallery/bajaj-samsung-s23.jpeg": {
+    "width": 1067,
+    "height": 1600
+  },
+  "../assets/gallery/mandira-orange-portrait.jpeg": {
+    "width": 1066,
+    "height": 1600
+  },
+  "../assets/gallery/bajaj-iphone17.jpeg": {
+    "width": 1100,
+    "height": 1600
+  },
+  "../assets/gallery/mg-hector-launch.jpeg": {
+    "width": 1280,
+    "height": 962
+  },
+  "../assets/gallery/saree-showcase.jpeg": {
+    "width": 1066,
+    "height": 1600
+  },
+  "../assets/gallery/keychron-launch.jpeg": {
+    "width": 1266,
+    "height": 791
+  },
+  "../assets/gallery/miss-world-press.jpeg": {
+    "width": 1600,
+    "height": 1067
+  },
+  "../assets/gallery/brand-ambassador-portrait.jpeg": {
+    "width": 1094,
+    "height": 1600
+  },
+  "../assets/gallery/mandira-wedding-collection.jpeg": {
+    "width": 1066,
+    "height": 1600
+  },
+  "../assets/gallery/miss-world-lamp-lighting.jpeg": {
+    "width": 1600,
+    "height": 942
+  },
+  "../assets/gallery/hilife-brides-launch.jpeg": {
+    "width": 1124,
+    "height": 750
+  },
+  "../assets/gallery/miss-world-jewellery.jpeg": {
+    "width": 1067,
+    "height": 1447
+  },
+  "../assets/gallery/jewellery-portrait.jpeg": {
+    "width": 1012,
+    "height": 1280
+  },
+  "../assets/gallery/samsung-tv-launch.jpeg": {
+    "width": 1600,
+    "height": 1066
+  },
+  "../assets/gallery/femina-press-conference.jpeg": {
+    "width": 1124,
+    "height": 750
+  },
+  "../assets/gallery/miss-world-press-conference.jpeg": {
+    "width": 1600,
+    "height": 1067
+  },
+  "../assets/gallery/miss-world-pair.jpeg": {
+    "width": 1600,
+    "height": 1067
+  },
+  "../assets/gallery/shriya-jewellery-launch.jpeg": {
+    "width": 1600,
+    "height": 1172
+  },
+  "../assets/videos/OWWhlf-hHck.jpg": {
+    "width": 1280,
+    "height": 720
+  },
+  "../assets/videos/ihNvQHfJclM.jpg": {
+    "width": 1280,
+    "height": 720
+  },
+  "../assets/videos/n3nOX8r6_dU.jpg": {
+    "width": 1280,
+    "height": 720
+  },
+  "../assets/videos/F1Kj2vC5Sdc.jpg": {
+    "width": 1280,
+    "height": 720
+  },
+  "../assets/videos/dybPHnqhwrY.jpg": {
+    "width": 1280,
+    "height": 720
+  },
+  "../assets/videos/A9JEH4k35gw.jpg": {
+    "width": 1280,
+    "height": 720
+  },
+  "../assets/events/navtha-silks.jpg": {
+    "width": 1206,
+    "height": 2128
+  },
+  "../assets/events/mg-hector-tomahawk-unveiling.jpeg": {
+    "width": 1280,
+    "height": 962
+  },
+  "../assets/events/hilife-exhibition-october.jpg": {
+    "width": 1206,
+    "height": 788
+  },
+  "../assets/events/bizav-india-awards-hyderabad.jpg": {
+    "width": 960,
+    "height": 600
+  },
+  "../assets/events/femina-miss-india-telangana-2027-launch.jpeg": {
+    "width": 750,
+    "height": 1124
+  },
+  "../assets/events/rana-daggubati-unveiling.jpg": {
+    "width": 960,
+    "height": 600
+  },
+  "../assets/events/angela-krislinzki-samsung-event.jpg": {
+    "width": 739,
+    "height": 1600
+  },
+  "../assets/events/asia-jewels-show-hyderabad-2026.jpg": {
+    "width": 1200,
+    "height": 800
+  },
+  "../assets/events/bajaj-electronics-lucky-draw.jpg": {
+    "width": 960,
+    "height": 644
+  },
+  "../assets/events/actress-taapsee-launch.jpg": {
+    "width": 1067,
+    "height": 1600
+  },
+  "../assets/events/tcei-best-pr-award.jpg": {
+    "width": 540,
+    "height": 960
+  },
+  "../assets/events/pv-sindhu-vizag-steel-brand-ambassador.jpg": {
+    "width": 960,
+    "height": 600
+  },
+  "../assets/events/keychron-vishal-peripherals-launch.jpeg": {
+    "width": 1266,
+    "height": 791
+  },
+  "../assets/events/bishan-singh-bedi-media-event.jpg": {
+    "width": 960,
+    "height": 600
+  },
+  "../assets/events/hi-life-jewels-december-2026.jpeg": {
+    "width": 1600,
+    "height": 1066
+  },
+  "../assets/services/media-relations.jpeg": {
+    "width": 1124,
+    "height": 750
+  },
+  "../assets/services/celebrity-management.jpeg": {
+    "width": 1066,
+    "height": 1600
+  },
+  "../assets/services/advertising.jpeg": {
+    "width": 1206,
+    "height": 806
+  },
+  "../assets/services/brand-management/03.webp": {
+    "width": 1350,
+    "height": 1800
+  },
+  "../assets/services/brand-management/02.webp": {
+    "width": 1600,
+    "height": 1212
+  },
+  "../assets/services/brand-management/05.webp": {
+    "width": 1600,
+    "height": 1068
+  },
+  "../assets/services/brand-management/04.jpg": {
+    "width": 2076,
+    "height": 2537
+  },
+  "../assets/services/event-management/03.jpg": {
+    "width": 3711,
+    "height": 2538
+  },
+  "../assets/services/event-management/02.jpg": {
+    "width": 2360,
+    "height": 1852
+  },
+  "../assets/services/event-management/05.jpg": {
+    "width": 3680,
+    "height": 2456
+  },
+  "../assets/services/event-management/04.jpg": {
+    "width": 5616,
+    "height": 3744
+  },
+  "../assets/services/corporate-pr/03.jpg": {
+    "width": 919,
+    "height": 613
+  },
+  "../assets/services/corporate-pr/05.webp": {
+    "width": 1360,
+    "height": 908
+  },
+  "../assets/services/corporate-pr/02.jpg": {
+    "width": 3318,
+    "height": 2412
+  },
+  "../assets/services/corporate-pr/04.webp": {
+    "width": 1360,
+    "height": 864
+  },
+  "../assets/services/influencer-marketing/03.webp": {
+    "width": 1068,
+    "height": 1600
+  },
+  "../assets/services/influencer-marketing/02.webp": {
+    "width": 1350,
+    "height": 1800
+  },
+  "../assets/services/influencer-marketing/05.webp": {
+    "width": 912,
+    "height": 1364
+  },
+  "../assets/services/influencer-marketing/04.webp": {
+    "width": 956,
+    "height": 1316
+  },
+  "../assets/services/product-launch.jpeg": {
+    "width": 1124,
+    "height": 750
+  },
+  "../assets/services/brand-management.jpeg": {
+    "width": 1600,
+    "height": 1067
+  },
+  "../assets/services/advertising/02.webp": {
+    "width": 1600,
+    "height": 1068
+  },
+  "../assets/services/advertising/05.webp": {
+    "width": 654,
+    "height": 1600
+  },
+  "../assets/services/advertising/03.png": {
+    "width": 1080,
+    "height": 897
+  },
+  "../assets/services/advertising/04.webp": {
+    "width": 832,
+    "height": 1597
+  },
+  "../assets/services/press-release/03.webp": {
+    "width": 1800,
+    "height": 1162
+  },
+  "../assets/services/press-release/02.webp": {
+    "width": 900,
+    "height": 1600
+  },
+  "../assets/services/press-release/05.webp": {
+    "width": 1800,
+    "height": 1558
+  },
+  "../assets/services/press-release/04.webp": {
+    "width": 1800,
+    "height": 980
+  },
+  "../assets/services/media-relations/02.webp": {
+    "width": 934,
+    "height": 1232
+  },
+  "../assets/services/celebrity-management/03.webp": {
+    "width": 1066,
+    "height": 1600
+  },
+  "../assets/services/celebrity-management/02.webp": {
+    "width": 1012,
+    "height": 1800
+  },
+  "../assets/services/celebrity-management/05.jpg": {
+    "width": 936,
+    "height": 1639
+  },
+  "../assets/services/celebrity-management/04.jpg": {
+    "width": 4416,
+    "height": 3472
+  },
+  "../assets/services/influencer-marketing.jpeg": {
+    "width": 1206,
+    "height": 1236
+  },
+  "../assets/services/product-launch/03.webp": {
+    "width": 720,
+    "height": 1280
+  },
+  "../assets/services/product-launch/02.webp": {
+    "width": 900,
+    "height": 1600
+  },
+  "../assets/services/product-launch/05.webp": {
+    "width": 1600,
+    "height": 1070
+  },
+  "../assets/services/product-launch/04.webp": {
+    "width": 1012,
+    "height": 1800
+  },
+  "../assets/services/event-management.jpeg": {
+    "width": 1067,
+    "height": 1600
+  },
+  "../assets/media/mid-day.png": {
+    "width": 960,
+    "height": 264
+  },
+  "../assets/media/andhrajyothi.png": {
+    "width": 200,
+    "height": 162
+  },
+  "../assets/media/velugu.png": {
+    "width": 327,
+    "height": 103
+  },
+  "../assets/media/hindimilap.png": {
+    "width": 255,
+    "height": 75
+  },
+  "../assets/media/eenadu.png": {
+    "width": 975,
+    "height": 280
+  },
+  "../assets/media/andhra-prabha.png": {
+    "width": 472,
+    "height": 118
+  },
+  "../assets/media/deccan-chronicle.png": {
+    "width": 678,
+    "height": 140
+  },
+  "../assets/media/munsif-daily.jpg": {
+    "width": 1004,
+    "height": 248
+  },
+  "../assets/media/lokshahi.png": {
+    "width": 960,
+    "height": 540
+  },
+  "../assets/media/rajasthan-patrika.webp": {
+    "width": 960,
+    "height": 191
+  },
+  "../assets/media/tv5-news.webp": {
+    "width": 759,
+    "height": 381
+  },
+  "../assets/media/business-standard.webp": {
+    "width": 390,
+    "height": 48
+  },
+  "../assets/media/the-hindu.webp": {
+    "width": 960,
+    "height": 116
+  },
+  "../assets/media/hans-india.png": {
+    "width": 936,
+    "height": 188
+  },
+  "../assets/media/telangana-today.webp": {
+    "width": 646,
+    "height": 91
+  },
+  "../assets/media/namaste.jpeg": {
+    "width": 407,
+    "height": 75
+  },
+  "../assets/media/dainik-bhaskar.png": {
+    "width": 960,
+    "height": 168
+  },
+  "../assets/media/sakshi.png": {
+    "width": 350,
+    "height": 138
+  },
+  "../assets/media/siasat.png": {
+    "width": 176,
+    "height": 80
+  },
+  "../assets/media/gujarat-today.jpg": {
+    "width": 350,
+    "height": 84
+  },
+  "../assets/clients/m.svg": {
+    "width": 280,
+    "height": 100
+  },
+  "../assets/clients/nexus-mall.svg": {
+    "width": 210.245,
+    "height": 69
+  },
+  "../assets/media/tv9.svg": {
+    "width": 2982.07,
+    "height": 3172.33
+  },
+  "../assets/media/hindu-businessline.svg": {
+    "width": 396,
+    "height": 52.933
+  },
+  "../assets/media/indian-express.svg": {
+    "width": 4480,
+    "height": 446.92
+  },
+  "../assets/media/times-of-india.svg": {
+    "width": 600,
+    "height": 48
+  }
+}

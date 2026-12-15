@@ -1,5 +1,5 @@
 import Reveal from './Reveal'
-import { clientLogo } from '../data/clientLogos'
+import { clientLogo, clientLogoDimensions } from '../data/clientLogos'
 
 /**
  * Editorial client wall. Shows the official brand logo when a file exists in
@@ -15,6 +15,7 @@ export default function ClientGrid({ clients }) {
     <ul className="grid grid-cols-2 gap-px border border-lightblue bg-lightblue sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
       {clients.map((c, i) => {
         const logo = clientLogo(c.slug)
+        const dimensions = clientLogoDimensions(c.slug)
         return (
           <Reveal
             as="li"
@@ -27,6 +28,8 @@ export default function ClientGrid({ clients }) {
                 <img
                   src={logo}
                   alt={`${c.name} logo`}
+                  width={dimensions.width}
+                  height={dimensions.height}
                   loading="lazy"
                   decoding="async"
                   className="max-h-12 w-auto max-w-full object-contain opacity-60 grayscale transition duration-300 ease-out group-hover:scale-105 group-hover:opacity-100 group-hover:grayscale-0 motion-reduce:transition-none sm:max-h-14"

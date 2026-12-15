@@ -1,3 +1,5 @@
+import imageDimensions from './imageDimensions.json'
+
 // Auto-discovers general "impact" photos dropped into src/assets/gallery/.
 //
 // Unlike eventPhotos / servicePhotos (which key off a specific slug elsewhere
@@ -19,10 +21,15 @@ for (const path in modules) {
     .pop()
     .replace(/\.[^.]+$/, '')
     .toLowerCase()
-  bySlug[stem] = modules[path]
+  bySlug[stem] = { src: modules[path], ...(imageDimensions[path] ?? {}) }
 }
 
 /** Returns the bundled URL for a gallery photo, or null when none is available. */
 export function galleryPhoto(slug) {
-  return bySlug[slug] ?? null
+  return bySlug[slug]?.src ?? null
+}
+
+export function galleryPhotoDimensions(slug) {
+  const { width, height } = bySlug[slug] ?? {}
+  return width && height ? { width, height } : {}
 }

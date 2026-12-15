@@ -8,9 +8,9 @@ import HeroVideo from '../components/HeroVideo'
 import CountUp from '../components/CountUp'
 import ImageReveal from '../components/ImageReveal'
 import { about, services, events, clients, media, network, company, seo, siteUrl } from '../data/site'
-import { clientLogo } from '../data/clientLogos'
-import { mediaLogo } from '../data/mediaLogos'
-import { eventPhoto } from '../data/eventPhotos'
+import { clientLogo, clientLogoDimensions } from '../data/clientLogos'
+import { mediaLogo, mediaLogoDimensions } from '../data/mediaLogos'
+import { eventPhoto, eventPhotoDimensions } from '../data/eventPhotos'
 
 /* -------------------------------------------------------------------------- */
 /*  Hero                                                                       */
@@ -281,6 +281,7 @@ function EventsTeaser() {
                     <ImageReveal delay={Math.min(i, 5) * 0.05}>
                       <img
                         src={eventPhoto(e.slug)}
+                        {...eventPhotoDimensions(e.slug)}
                         alt=""
                         loading="lazy"
                         decoding="async"
@@ -367,6 +368,7 @@ function ClientsStrip() {
                 {logo ? (
                   <img
                     src={logo}
+                    {...clientLogoDimensions(c.slug)}
                     alt=""
                     className="h-7 w-auto object-contain opacity-50 grayscale sm:h-8"
                   />
@@ -411,6 +413,7 @@ function MediaStrip() {
                 {logo ? (
                   <img
                     src={logo}
+                    {...mediaLogoDimensions(m.slug)}
                     alt=""
                     className={`w-auto object-contain opacity-50 grayscale ${
                       m.tall ? 'h-10 sm:h-12' : 'h-7 sm:h-8'

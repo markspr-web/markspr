@@ -6,7 +6,7 @@ import Reveal, { RevealLine } from '../components/Reveal'
 import FeaturePhoto from '../components/FeaturePhoto'
 import NotFound from './NotFound'
 import { events, services, siteUrl, company } from '../data/site'
-import { eventPhoto } from '../data/eventPhotos'
+import { eventPhoto, eventPhotoDimensions } from '../data/eventPhotos'
 
 export default function EventDetail() {
   const { slug } = useParams()
@@ -18,6 +18,7 @@ export default function EventDetail() {
   const next = events[(index + 1) % events.length]
   const service = services.find((s) => s.slug === event.related)
   const photo = eventPhoto(event.slug)
+  const photoDimensions = eventPhotoDimensions(event.slug)
   const path = `/events/${event.slug}`
 
   const crumbs = [
@@ -30,27 +31,29 @@ export default function EventDetail() {
     <>
       <Seo
         title={`${event.seoTitle || event.title} | Marks Media Communication`}
-        description={event.seoDescription || `${event.title} — part of the work of ${company.name}, a public relations and advertising agency in Hyderabad. Category: ${event.tag}.`}
+        description={event.seoDescription || `Photos and event coverage for ${event.title}, from ${company.name}’s event archive.`}
         path={path}
         keywords={event.seoKeywords || `${event.tag}, ${event.title}, event management agency Hyderabad, PR agency events`}
         type="article"
         schema={[
           breadcrumbSchema(crumbs),
-          {
-            '@type': 'Event',
-            name: event.title,
-            description: event.seoDescription || `${event.title}. Category: ${event.tag}.`,
-            ...(event.startDate ? { startDate: event.startDate } : {}),
-            ...(event.endDate ? { endDate: event.endDate } : {}),
-            ...(photo ? { image: `${siteUrl}${photo}` } : {}),
-            organizer: { '@id': `${siteUrl}/#organization` },
-            eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
-            location: {
-              '@type': 'Place',
-              name: 'India',
-              address: { '@type': 'PostalAddress', addressCountry: 'IN' },
-            },
-          },
+          ...(event.startDate && event.eventLocation
+            ? [{
+                '@type': 'Event',
+                name: event.title,
+                description: event.seoDescription || `Photos and event coverage for ${event.title}, from ${company.name}’s event archive.`,
+                startDate: event.startDate,
+                ...(event.endDate ? { endDate: event.endDate } : {}),
+                ...(photo ? { image: `${siteUrl}${photo}` } : {}),
+                organizer: { '@id': `${siteUrl}/#organization` },
+                eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+                location: {
+                  '@type': 'Place',
+                  name: event.eventLocation.name,
+                  address: { '@type': 'PostalAddress', ...event.eventLocation.address },
+                },
+              }]
+            : []),
         ]}
       />
 
@@ -58,7 +61,7 @@ export default function EventDetail() {
         label="Events"
         breadcrumbs={crumbs}
         titleLines={[event.title]}
-        intro={`This event is part of the public record of work of ${company.name}.${event.dateLabel ? ` Scheduled for ${event.dateLabel}.` : ''} Category: ${event.tag}.`}
+        intro={`This event is part of the public record of work of ${company.name}.${event.dateLabel ? ` Date: ${event.dateLabel}.` : ''} Category: ${event.tag}.`}
       />
 
       <section className="bg-white">
@@ -100,6 +103,7 @@ export default function EventDetail() {
             </div>
 
             <div className="lg:col-span-8">
+              <h2 className="sr-only">Event coverage</h2>
               <Reveal>
                 {photo ? (
                   <figure className="group">
@@ -107,6 +111,8 @@ export default function EventDetail() {
                       <img
                         src={photo}
                         alt={`${event.title} — event by ${company.name}`}
+                        width={photoDimensions.width}
+                        height={photoDimensions.height}
                         loading="lazy"
                         decoding="async"
                         className="max-h-[36rem] w-auto max-w-full object-contain grayscale transition duration-500 ease-out will-change-[filter] group-hover:scale-[1.025] group-hover:grayscale-0 motion-reduce:transition-none"

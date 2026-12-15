@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Play, ArrowUpRight } from 'lucide-react'
 import Reveal from './Reveal'
-import { galleryPhoto } from '../data/galleryPhotos'
+import { galleryPhoto, galleryPhotoDimensions } from '../data/galleryPhotos'
 
 function Reel({ reel, index }) {
   const [live, setLive] = useState(false)
@@ -30,6 +30,7 @@ function Reel({ reel, index }) {
             {poster && (
               <img
                 src={poster}
+                {...galleryPhotoDimensions(reel.poster)}
                 alt=""
                 loading="lazy"
                 decoding="async"

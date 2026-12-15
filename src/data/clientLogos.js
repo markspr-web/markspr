@@ -1,3 +1,5 @@
+import imageDimensions from './imageDimensions.json'
+
 // Auto-discovers official client logos dropped into src/assets/clients/.
 //
 // Drop a file named after the client's `slug` (see `clients` in site.js), e.g.
@@ -20,13 +22,18 @@ for (const path in modules) {
     .pop()
     .replace(/\.[^.]+$/, '')
     .toLowerCase()
-  bySlug[stem] = modules[path]
+  bySlug[stem] = { src: modules[path], ...(imageDimensions[path] ?? {}) }
 }
 
 /** Returns the bundled URL for a client's logo, or null when none is available. */
 export function clientLogo(slug) {
-  return bySlug[slug] ?? null
+  return bySlug[slug]?.src ?? null
 }
 
 /** Number of client logo files currently present. */
 export const clientLogoCount = Object.keys(bySlug).length
+
+export function clientLogoDimensions(slug) {
+  const { width, height } = bySlug[slug] ?? {}
+  return width && height ? { width, height } : {}
+}

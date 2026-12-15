@@ -40,6 +40,8 @@ export default function ServiceGallery({ photos, caption }) {
                 <img
                   src={p.src}
                   alt={p.alt}
+                  width={p.width}
+                  height={p.height}
                   loading="lazy"
                   decoding="async"
                   className="block h-auto w-full grayscale transition duration-500 ease-out will-change-transform group-hover:scale-[1.03] group-hover:grayscale-0 motion-reduce:transition-none"

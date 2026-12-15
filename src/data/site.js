@@ -91,6 +91,7 @@ export const services = [
     slug: 'media-relations',
     title: 'Media Relations',
     summary: 'The bridge between your message and the audience it is meant for.',
+    seoDescription: 'Build stronger relationships between your message and its audience through media relations from Marks Media Communication in Hyderabad.',
     body: [
       'Information is power. In today’s world of technology and information, media plays a crucial role in defining opinions and perspectives.',
       'Marks Media Communication treats media relations as a pivotal part of reaching out and building relationships with the public. The firm’s long-standing rapport with the media has repeatedly proven valuable — it is the bridge that delivers a concise message to the right audience.',
@@ -100,6 +101,7 @@ export const services = [
     slug: 'press-release',
     title: 'Press Release',
     summary: 'Source copy that shapes the story before it is written.',
+    seoDescription: 'Create clear press releases that shape stories and give media reliable source copy with Marks Media Communication in Hyderabad.',
     body: [
       'The press release is the most important document for establishing and shaping news stories and angles, and it serves as primary source copy for news outlets.',
       'Our professional team of writers studies the history, objectives and expectations of each client, uses the appropriate terminology, and sends a precise message after a detailed analysis of the target audience and the medium of communication.',
@@ -109,6 +111,7 @@ export const services = [
     slug: 'brand-management',
     title: 'Brand Management',
     summary: 'Turning a product into a brand the market recognises.',
+    seoDescription: 'Build a recognisable brand through research-led positioning and campaigns from Marks Media Communication in Hyderabad.',
     body: [
       'A product becomes a brand only after it earns the essence of success.',
       'Marks Media Communication is known for tracing out and formulating effective, powerful strategies and campaigns that add up to efficient branding — delivering on the promise made to customers through the company name, its unique selling proposition, its logo and the qualities that reflect its standing in the market.',
@@ -118,6 +121,7 @@ export const services = [
     slug: 'corporate-pr',
     title: 'Corporate P.R',
     summary: 'Communication across every internal and external channel.',
+    seoDescription: 'Strengthen corporate reputation through internal and external communication with Marks Media Communication in Hyderabad.',
     body: [
       'Corporate PR carries many platforms for communication, across two primary channels — internal and external — that disseminate information to different publics.',
       'At Marks Media Communication it is designed to enhance corporate image by exploring different scenarios and providing pragmatic solutions: corporate strategy, corporate planning, employee-driven performance and creative sales campaigns.',
@@ -128,6 +132,7 @@ export const services = [
     slug: 'product-launch',
     title: 'Product Launch',
     summary: 'Research-led launches built on the merits of the product.',
+    seoDescription: 'Plan product launches around market research, product strengths and the right audience with Marks Media Communication in Hyderabad.',
     body: [
       'Companies launch products every day. Marks Media Communication is regarded as the brainwave behind a launch.',
       'Our teams gather information at scale, tracing out the merits and USP that showcase the superior nature of the product and its relationship to competitor products — market scenario, target audience, the favourable season, and the appropriate theme and idea for the launch.',
@@ -137,6 +142,7 @@ export const services = [
     slug: 'advertising',
     title: 'Advertising',
     summary: 'Print, electronic and outdoor — complete advertising solutions.',
+    seoDescription: 'Reach audiences through print, electronic and outdoor advertising with Marks Media Communication in Hyderabad.',
     body: [
       'Advertising serves a critical purpose in business. It introduces products, creates awareness, carries corporate social responsibility initiatives and builds brand and product recall.',
       'Marks Media works across print media, electronic media and outdoor media, with experienced designers, copywriters and marketing professionals delivering complete advertising solutions.',
@@ -146,6 +152,7 @@ export const services = [
     slug: 'event-management',
     title: 'Event Management',
     summary: 'Planned, coordinated, monitored and evaluated to the last detail.',
+    seoDescription: 'Plan and coordinate events, from venue to talent, with Marks Media Communication’s event team in Hyderabad.',
     body: [
       'Event management is a booming industry, and Marks Media Communication knows the tricks of the trade — an open-minded approach that makes each experience memorable.',
       'Through long-standing ties across many industries, we plan, coordinate, monitor and evaluate events, including risk management and adherence to ethical and legal guidelines. Attention to detail is what makes your drive for success our passion — from arranging the location to inviting the celebrity.',
@@ -155,6 +162,7 @@ export const services = [
     slug: 'celebrity-management',
     title: 'Celebrity Management',
     summary: 'A large roster of celebrities for launches, shows and brand roles.',
+    seoDescription: 'Connect brands with celebrities for launches, events and ambassador roles through Marks Media Communication in Hyderabad.',
     body: [
       'Marks Media Communication works with a large roster of celebrities.',
       'Whether you need a celebrity for a product launch or a brand ambassador for your brand, we arrange talent for product launches, shows, inaugurations, events, collection launches and brand ambassador roles.',
@@ -164,6 +172,7 @@ export const services = [
     slug: 'influencer-marketing',
     title: 'Influencer Marketing',
     summary: 'Matching brands with the right voices to reach audiences where they already are.',
+    seoDescription: 'Plan creator partnerships, content and campaign measurement with Marks Media Communication’s influencer marketing team in Hyderabad.',
     body: [
       'Audiences increasingly place their trust in people rather than in advertisements. Influencer marketing puts a brand in front of an engaged following through a voice that community already listens to.',
       'Marks Media Communication identifies creators whose audience, tone and values align with the brand, then plans and manages the collaboration from end to end — briefing, content direction, scheduling, disclosure and review — and tracks the response so each campaign informs the next.',
@@ -278,13 +287,21 @@ export const events = [
       'Hi Life Jewels exhibition in Hyderabad, December 11–13, 2026, managed by Marks Media Communication. Explore event photography and the agency’s event management work.',
     seoKeywords:
       'Hi Life Jewels, Hi Life Jewels Hyderabad, jewellery exhibition Hyderabad December 2026, event management Hyderabad, Marks Media Communication',
+    dateLabel: '11–13 December 2026',
+    startDate: '2026-12-11',
+    endDate: '2026-12-13',
+    eventLocation: {
+      name: 'Hyderabad',
+      address: { addressLocality: 'Hyderabad', addressRegion: 'Telangana', addressCountry: 'IN' },
+    },
     tag: 'Event Management',
     related: 'event-management',
   },
   {
     slug: 'femina-miss-india-telangana-2027-launch',
     title: 'Femina Miss India Telangana 2027 launched at The Westin, Hyderabad',
-    seoTitle: 'Femina Miss India Telangana 2027 launch',
+    seoTitle: 'Femina Miss India Telangana 2027',
+    seoDescription: 'Femina Miss India Telangana 2027 launch at The Westin, Hyderabad, featured in Marks Media Communication’s event archive.',
     tag: 'Event Management',
     related: 'event-management',
   },
@@ -292,6 +309,7 @@ export const events = [
     slug: 'mg-hector-tomahawk-unveiling',
     title: 'MG Hector Tomahawk unveiled at Vibrant MG, Secunderabad',
     seoTitle: 'MG Hector Tomahawk unveiling',
+    seoDescription: 'MG Hector Tomahawk unveiling at Vibrant MG, Secunderabad, featured in Marks Media Communication’s event archive.',
     tag: 'Product Launch',
     related: 'product-launch',
   },
@@ -299,30 +317,37 @@ export const events = [
     slug: 'keychron-vishal-peripherals-launch',
     title: 'Keychron launched in Hyderabad at Vishal Peripherals',
     seoTitle: 'Keychron launch, Hyderabad',
+    seoDescription: 'Keychron launch at Vishal Peripherals, Hyderabad, featured in Marks Media Communication’s event archive.',
     tag: 'Product Launch',
     related: 'product-launch',
   },
   {
     slug: 'actress-taapsee-launch',
     title: 'Actress Taapsee at a Launch',
+    seoDescription: 'Actress Taapsee at a launch, featured in Marks Media Communication’s event archive. View event photography and coverage.',
     tag: 'Celebrity Launch',
     related: 'celebrity-management',
   },
   {
     slug: 'rana-daggubati-unveiling',
     title: 'Actor Rana Daggubati at an Unveiling',
+    seoDescription: 'Actor Rana Daggubati at an unveiling, featured in Marks Media Communication’s event archive.',
     tag: 'Celebrity Event',
     related: 'celebrity-management',
   },
   {
     slug: 'pv-sindhu-vizag-steel-brand-ambassador',
     title: 'P.V. Sindhu announced as Brand Ambassador of RINL – Vizag Steel Plant',
+    seoTitle: 'P.V. Sindhu for Vizag Steel',
+    seoDescription: 'P.V. Sindhu’s Vizag Steel brand ambassador announcement, featured in Marks Media Communication’s event archive.',
     tag: 'Brand Ambassador',
     related: 'celebrity-management',
   },
   {
     slug: 'tcei-best-pr-award',
     title: 'Best PR Award to Marks Media Communication by TCEI',
+    seoTitle: 'TCEI Best PR Award',
+    seoDescription: 'Marks Media Communication’s PR award from TCEI, recorded in the agency’s event archive.',
     tag: 'Recognition',
     related: 'public-relations',
   },
@@ -431,44 +456,44 @@ export const siteUrl = 'https://markspr.com'
 // -----------------------------------------------------------------------------
 export const seo = {
   home: {
-    title: 'PR Agency in Hyderabad, South India & India | Marks Media Communication',
+    title: 'PR Agency in Hyderabad | Marks Media Communication',
     description:
-      'Marks Media Communication is a PR and advertising agency in Hyderabad — one of the oldest in South India, with 40+ years and 1000+ brands served across India. Media relations, corporate PR, branding, events and celebrity management.',
+      'Marks Media Communication is a Hyderabad PR and advertising agency with 40+ years of experience, serving more than 1,000 brands across India.',
     keywords:
       'PR agency in Hyderabad, PR agency in South India, PR agency in India, public relations agency Hyderabad, best PR agency Hyderabad, PR firm Hyderabad, PR company Telangana, advertising agency Hyderabad, media relations, corporate PR, celebrity management',
   },
   about: {
-    title: 'About Us | One of the Oldest PR Agencies in South India — Marks Media',
+    title: 'About Marks Media Communication | Hyderabad PR Agency',
     description:
-      'One of the oldest public relations agencies in South India — Marks Media Communication specialises in PR, advertising, branding, image management and crisis management from Banjara Hills, Hyderabad.',
+      'Learn about Marks Media Communication, a Hyderabad PR agency with more than 40 years of experience in public relations, advertising and brand management.',
     keywords:
       'about Marks Media Communication, PR agency in Hyderabad, oldest PR agency in South India, PR agency in India, advertising agency Hyderabad, corporate reputation, image management',
   },
   services: {
-    title: 'PR & Advertising Services in Hyderabad | Marks Media Communication',
+    title: 'PR & Advertising Services in Hyderabad | Marks Media',
     description:
-      'Media relations, press releases, brand management, corporate PR, product launches, advertising, event management, celebrity management and influencer marketing from a PR agency with more than 40 years of experience.',
+      'Explore PR and advertising services from Marks Media Communication in Hyderabad, from media relations and brand management to launches, events and influencer marketing.',
     keywords:
       'PR services Hyderabad, PR services India, advertising services Hyderabad, media relations, press release, brand management, corporate PR, product launch, event management, celebrity management, influencer marketing',
   },
   publicRelations: {
-    title: 'Public Relations Agency in Hyderabad | Media Relations & Crisis PR',
+    title: 'Public Relations in Hyderabad | Marks Media Communication',
     description:
-      'Public relations that shapes and protects reputation — media relations, media monitoring, press releases, brand management, corporate PR, concept promotions and crisis management from a Hyderabad PR agency working across South India and India.',
+      'Public relations in Hyderabad from Marks Media Communication: media relations, press releases, corporate PR and crisis management for brands across India.',
     keywords:
       'public relations agency Hyderabad, PR agency in Hyderabad, PR agency South India, media relations, media monitoring, press release, crisis management, corporate PR Hyderabad',
   },
   events: {
-    title: 'Events in Hyderabad | Asia Jewels, Hi Life & Navtha Silks | Marks Media',
+    title: 'Events & Launches in Hyderabad | Marks Media Communication',
     description:
-      'Product launches, exhibitions, store launches, celebrity appearances and award ceremonies managed by Marks Media Communication in Hyderabad, including Asia Jewels Show Hyderabad 2026, Hi Life Jewels on December 11–13, 2026 and the Navtha Silks store launch.',
+      'Browse event coverage from Marks Media Communication in Hyderabad, including Asia Jewels Show, Hi Life Jewels and the Navtha Silks store launch.',
     keywords:
       'Asia Jewels Show Hyderabad 2026, Hi Life Jewels Hyderabad December 2026, Navtha Silks store launch, store launch Hyderabad, event management agency Hyderabad, product launch, celebrity appearances, award ceremonies',
   },
   network: {
     title: 'Our Network | Media, Industry & Celebrity Relationships',
     description:
-      'Marks Media Communication works from the Deccan region of India through media, industry and celebrity relationships built over more than 40 years, across print, electronic and outdoor media.',
+      'Explore Marks Media Communication’s media, industry and celebrity network, built across South India and India over more than 40 years.',
     keywords:
       'PR network India, media relationships, celebrity management, advertising media, PR agency South India',
   },
@@ -492,7 +517,10 @@ export const seo = {
 }
 
 // Absolute URL helpers -------------------------------------------------------
-export const absUrl = (path = '/') => `${siteUrl}${path === '/' ? '' : path}`
+export const absUrl = (path = '/') => {
+  const normalized = path === '/' || path === '' ? '/' : `/${path.replace(/^\/+|\/+$/g, '')}`
+  return `${siteUrl}${normalized}`
+}
 export const ogImage = `${siteUrl}/og-image.png`
 
 // Organization / LocalBusiness structured data (shared) ---------------------
@@ -546,5 +574,5 @@ export const websiteSchema = {
   name: company.name,
   url: `${siteUrl}/`,
   publisher: { '@id': `${siteUrl}/#organization` },
-  inLanguage: 'en',
+  inLanguage: 'en-IN',
 }

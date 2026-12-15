@@ -12,6 +12,8 @@ export default function VideoBand({ video }) {
     <section className="relative isolate overflow-hidden bg-navy">
       <img
         src={video.image}
+        width={video.width}
+        height={video.height}
         alt=""
         loading="lazy"
         decoding="async"

@@ -7,7 +7,7 @@ import { videos } from '../data/videos'
 import Reveal from '../components/Reveal'
 import ImageReveal from '../components/ImageReveal'
 import { services, anyEvent, seo, siteUrl } from '../data/site'
-import { servicePhoto } from '../data/servicePhotos'
+import { servicePhoto, servicePhotoDimensions } from '../data/servicePhotos'
 
 const crumbs = [
   { name: 'Home', path: '/' },
@@ -30,6 +30,7 @@ function Row({ s, i }) {
                 <ImageReveal delay={delay}>
                   <img
                     src={photo}
+                    {...servicePhotoDimensions(s.slug)}
                     alt=""
                     loading="lazy"
                     decoding="async"

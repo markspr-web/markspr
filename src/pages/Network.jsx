@@ -7,7 +7,7 @@ import Reveal, { RevealLine } from '../components/Reveal'
 import PhotoStrip from '../components/PhotoStrip'
 import CountUp from '../components/CountUp'
 import { network, seo } from '../data/site'
-import { servicePhoto } from '../data/servicePhotos'
+import { servicePhoto, servicePhotoDimensions } from '../data/servicePhotos'
 
 const crumbs = [
   { name: 'Home', path: '/' },
@@ -77,16 +77,19 @@ export default function Network() {
               {
                 slug: 'brand-management-network',
                 src: servicePhoto('brand-management'),
+                ...servicePhotoDimensions('brand-management'),
                 alt: 'Brand management — from the record of Marks Media Communication',
               },
               {
                 slug: 'product-launch-network',
                 src: servicePhoto('product-launch'),
+                ...servicePhotoDimensions('product-launch'),
                 alt: 'Industry product launch — from the record of Marks Media Communication',
               },
               {
                 slug: 'event-management-network',
                 src: servicePhoto('event-management'),
+                ...servicePhotoDimensions('event-management'),
                 alt: 'Event management reach — from the record of Marks Media Communication',
               },
             ]}

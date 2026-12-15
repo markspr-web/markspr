@@ -1,3 +1,5 @@
+import imageDimensions from './imageDimensions.json'
+
 // Auto-discovers media/press logos dropped into src/assets/media/.
 //
 // Drop a file named after the outlet's `slug` (see `media` in site.js), e.g.
@@ -20,10 +22,15 @@ for (const path in modules) {
     .pop()
     .replace(/\.[^.]+$/, '')
     .toLowerCase()
-  bySlug[stem] = modules[path]
+  bySlug[stem] = { src: modules[path], ...(imageDimensions[path] ?? {}) }
 }
 
 /** Returns the bundled URL for a media outlet's logo, or null when none is available. */
 export function mediaLogo(slug) {
-  return bySlug[slug] ?? null
+  return bySlug[slug]?.src ?? null
+}
+
+export function mediaLogoDimensions(slug) {
+  const { width, height } = bySlug[slug] ?? {}
+  return width && height ? { width, height } : {}
 }

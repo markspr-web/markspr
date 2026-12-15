@@ -30,7 +30,7 @@ export default function ServiceDetail() {
     <>
       <Seo
         title={`${service.title} | Marks Media Communication`}
-        description={`${service.summary} A ${service.title.toLowerCase()} service from Marks Media Communication — a PR and advertising agency in Hyderabad with more than 40 years of experience.`}
+        description={service.seoDescription || `${service.summary} Marks Media Communication provides ${service.title.toLowerCase()} in Hyderabad.`}
         path={path}
         keywords={`${service.title}, ${service.title} agency Hyderabad, public relations, advertising agency, Marks Media Communication`}
         type="article"

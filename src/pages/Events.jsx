@@ -7,7 +7,7 @@ import PageHero from '../components/PageHero'
 import VideoBand from '../components/VideoBand'
 import { videos } from '../data/videos'
 import { events, seo, siteUrl } from '../data/site'
-import { eventPhoto } from '../data/eventPhotos'
+import { eventPhoto, eventPhotoDimensions } from '../data/eventPhotos'
 import ImageReveal from '../components/ImageReveal'
 
 const crumbs = [
@@ -98,6 +98,7 @@ export default function Events() {
                           <ImageReveal delay={Math.min(i, 5) * 0.04}>
                             <img
                               src={eventPhoto(e.slug)}
+                              {...eventPhotoDimensions(e.slug)}
                               alt=""
                               loading="lazy"
                               decoding="async"

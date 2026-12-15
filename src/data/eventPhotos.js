@@ -1,3 +1,5 @@
+import imageDimensions from './imageDimensions.json'
+
 // Auto-discovers event photos dropped into src/assets/events/.
 //
 // Drop a file named after the event's `slug` (see `events` in site.js), e.g.
@@ -23,13 +25,19 @@ for (const path in modules) {
     .pop()
     .replace(/\.[^.]+$/, '')
     .toLowerCase()
-  bySlug[stem] = modules[path]
+  bySlug[stem] = { src: modules[path], ...(imageDimensions[path] ?? {}) }
 }
 
 /** Returns the bundled URL for an event's photo, or null when none is available. */
 export function eventPhoto(slug) {
-  return bySlug[slug] ?? null
+  return bySlug[slug]?.src ?? null
 }
 
 /** Number of event photo files currently present. */
 export const eventPhotoCount = Object.keys(bySlug).length
+
+/** Intrinsic dimensions for an event image, when available. */
+export function eventPhotoDimensions(slug) {
+  const { width, height } = bySlug[slug] ?? {}
+  return width && height ? { width, height } : {}
+}

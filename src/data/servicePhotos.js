@@ -1,3 +1,5 @@
+import imageDimensions from './imageDimensions.json'
+
 // Each service has 5 photo slots.
 // Put files in src/assets/services/<slug>/01.jpg ... 05.jpg (jpg, jpeg, png, webp).
 // A slot with no file shows an empty numbered placeholder.
@@ -27,23 +29,34 @@ for (const path in folderModules) {
   const slug = parts.pop().toLowerCase()
   const n = parseInt(file.replace(/\.[^.]+$/, ''), 10)
   if (!Number.isInteger(n) || n < 1 || n > SLOT_COUNT) continue
-  ;(bySlug[slug] ??= {})[n] = folderModules[path]
+  ;(bySlug[slug] ??= {})[n] = { src: folderModules[path], ...(imageDimensions[path] ?? {}) }
+}
+
+// These image files were byte-identical across the two service galleries.
+// Reuse the advertising originals in the media-relations gallery after deduping.
+for (const n of [3, 4, 5]) {
+  if (bySlug.advertising?.[n]) (bySlug['media-relations'] ??= {})[n] = bySlug.advertising[n]
 }
 
 const legacyBySlug = {}
 for (const path in legacyModules) {
   const stem = path.split('/').pop().replace(/\.[^.]+$/, '').toLowerCase()
-  legacyBySlug[stem] = legacyModules[path]
+  legacyBySlug[stem] = { src: legacyModules[path], ...(imageDimensions[path] ?? {}) }
 }
+
+// These legacy hero files were also byte-identical; share the kept source.
+legacyBySlug['corporate-pr'] = legacyBySlug.advertising
+legacyBySlug['press-release'] = legacyBySlug['media-relations']
 
 /** Always returns 5 entries: { n, src (or null), alt } */
 export function servicePhotos(slug, title = '', companyName = '') {
   const slots = bySlug[slug] ?? {}
   return Array.from({ length: SLOT_COUNT }, (_, i) => {
     const n = i + 1
-    const src = slots[n] ?? (n === 1 ? legacyBySlug[slug] : null) ?? null
+    const asset = slots[n] ?? (n === 1 ? legacyBySlug[slug] : null) ?? null
+    const src = asset?.src ?? null
     const alt = altOverrides[slug]?.[n] ?? `${title} — work by ${companyName} (photo ${n})`
-    return { n, src, alt }
+    return { n, src, alt, width: asset?.width, height: asset?.height }
   })
 }
 
@@ -56,3 +69,7 @@ export function servicePhoto(slug) {
 export const servicePhotoCount =
   Object.values(bySlug).reduce((sum, s) => sum + Object.keys(s).length, 0) +
   Object.keys(legacyBySlug).length
+export function servicePhotoDimensions(slug) {
+  const photo = servicePhotos(slug).find((item) => item.src)
+  return photo?.width && photo?.height ? { width: photo.width, height: photo.height } : {}
+}
