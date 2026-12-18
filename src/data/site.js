@@ -258,6 +258,30 @@ export const publicRelations = {
 // filter chips on /events. `related` links to a service slug.
 export const events = [
   {
+    slug: 'hilife-exhibition-wedding-festive-edit-curtain-raiser',
+    title: 'HILIFE EXHIBITION THE WEDDING & FESTIVE EDIT Curtain Raiser',
+    seoTitle: 'Hi Life Wedding & Festive Edit',
+    seoDescription: 'Photography from the Hi Life Exhibition The Wedding & Festive Edit curtain raiser, featured in Marks Media Communication’s event archive.',
+    seoKeywords: 'Hi Life Exhibition Wedding & Festive Edit, curtain raiser, event management, Marks Media Communication',
+    tag: 'Event Management',
+    related: 'event-management',
+  },
+  {
+    slug: 'hi-life-jewels',
+    title: 'Hi Life Jewels',
+    seoTitle: 'Hi Life Jewels',
+    seoDescription:
+      'Hi Life Jewels exhibition in Hyderabad, featured in Marks Media Communication’s event archive. Explore event photography and the agency’s event management work.',
+    seoKeywords:
+      'Hi Life Jewels, Hi Life Jewels Hyderabad, jewellery exhibition Hyderabad, event management Hyderabad, Marks Media Communication',
+    eventLocation: {
+      name: 'Hyderabad',
+      address: { addressLocality: 'Hyderabad', addressRegion: 'Telangana', addressCountry: 'IN' },
+    },
+    tag: 'Event Management',
+    related: 'event-management',
+  },
+  {
     slug: 'navtha-silks',
     title: 'Navtha Silks',
     seoTitle: 'Navtha Silks Store Launch',
@@ -279,24 +303,8 @@ export const events = [
     tag: 'Event Management',
     related: 'event-management',
   },
-  {
-    slug: 'hi-life-jewels-december-2026',
-    title: 'Hi Life Jewels',
-    seoTitle: 'Hi Life Jewels, Dec 11–13, 2026',
-    seoDescription:
-      'Hi Life Jewels exhibition in Hyderabad, December 11–13, 2026, managed by Marks Media Communication. Explore event photography and the agency’s event management work.',
-    seoKeywords:
-      'Hi Life Jewels, Hi Life Jewels Hyderabad, jewellery exhibition Hyderabad December 2026, event management Hyderabad, Marks Media Communication',
-    dateLabel: '11–13 December 2026',
-    startDate: '2026-12-11',
-    endDate: '2026-12-13',
-    eventLocation: {
-      name: 'Hyderabad',
-      address: { addressLocality: 'Hyderabad', addressRegion: 'Telangana', addressCountry: 'IN' },
-    },
-    tag: 'Event Management',
-    related: 'event-management',
-  },
+
+
   {
     slug: 'femina-miss-india-telangana-2027-launch',
     title: 'Femina Miss India Telangana 2027 launched at The Westin, Hyderabad',

@@ -223,10 +223,6 @@
     "width": 960,
     "height": 600
   },
-  "../assets/events/hi-life-jewels-december-2026.jpeg": {
-    "width": 1600,
-    "height": 1066
-  },
   "../assets/services/media-relations.jpeg": {
     "width": 1124,
     "height": 750
@@ -490,5 +486,13 @@
   "../assets/media/times-of-india.svg": {
     "width": 600,
     "height": 48
+  },
+  "../assets/events/hilife-exhibition-wedding-festive-edit-curtain-raiser.webp": {
+    "width": 1800,
+    "height": 1200
+  },
+  "../assets/events/hi-life-jewels.jpeg": {
+    "width": 1600,
+    "height": 1066
   }
 }
