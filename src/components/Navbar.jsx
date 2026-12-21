@@ -1,12 +1,23 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { AnimatePresence, m } from 'framer-motion'
-import { Menu, X, ArrowRight } from 'lucide-react'
+import { Menu, X, ArrowRight, Sun, Moon } from 'lucide-react'
 import { nav } from '../data/site'
 
 export default function Navbar() {
   const [open, setOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
+  const [dark, setDark] = useState(false)
+  const [themeReady, setThemeReady] = useState(false)
+
+  useEffect(() => {
+    try {
+      setDark(window.localStorage.getItem('marks-theme') === 'dark')
+    } catch {
+      setDark(false)
+    }
+    setThemeReady(true)
+  }, [])
   const { pathname } = useLocation()
 
   useEffect(() => setOpen(false), [pathname])
@@ -19,6 +30,17 @@ export default function Navbar() {
   }, [])
 
   useEffect(() => {
+    if (!themeReady) return
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+    document.documentElement.style.colorScheme = dark ? 'dark' : 'light'
+    try {
+      window.localStorage.setItem('marks-theme', dark ? 'dark' : 'light')
+    } catch {
+      // Keep the in-page toggle working when storage is unavailable.
+    }
+  }, [dark, themeReady])
+
+  useEffect(() => {
     document.body.style.overflow = open ? 'hidden' : ''
     return () => {
       document.body.style.overflow = ''
@@ -27,7 +49,7 @@ export default function Navbar() {
 
   return (
     <header
-      className={`sticky top-0 z-50 bg-white transition-shadow duration-300 ${
+      className={`site-header sticky top-0 z-50 bg-white transition-shadow duration-300 ${
         scrolled ? 'border-b border-lightblue shadow-[0_1px_20px_rgba(11,36,51,0.06)]' : 'border-b border-transparent'
       }`}
     >
@@ -43,7 +65,7 @@ export default function Navbar() {
             />
           </Link>
 
-          <nav className="hidden items-center gap-7 xl:flex" aria-label="Primary">
+          <nav className="hidden items-center gap-6 xl:flex" aria-label="Primary">
             {nav.map((item) => (
               <NavLink
                 key={item.to}
@@ -58,6 +80,20 @@ export default function Navbar() {
               </NavLink>
             ))}
           </nav>
+
+          <button
+            type="button"
+            onClick={() => setDark((current) => !current)}
+            className="theme-toggle group inline-flex h-11 shrink-0 items-center gap-2 rounded-full border border-lightblue bg-offwhite p-1 pr-3 text-navy transition-all duration-300 hover:border-blue hover:shadow-[0_4px_16px_rgba(0,136,184,0.16)] focus-visible:outline-blue"
+            aria-label={`Switch to ${dark ? 'light' : 'dark'} theme`}
+            aria-pressed={dark}
+            title={`Switch to ${dark ? 'light' : 'dark'} theme`}
+          >
+            <span className="theme-toggle-icon flex h-8 w-8 items-center justify-center rounded-full bg-white text-blue shadow-sm transition-all duration-300 group-hover:rotate-[-12deg]">
+              {dark ? <Sun size={17} strokeWidth={2.1} /> : <Moon size={17} strokeWidth={2.1} />}
+            </span>
+            <span className="font-display text-[10px] font-bold uppercase tracking-[0.13em]">{dark ? 'Light' : 'Dark'}</span>
+          </button>
 
           <button
             type="button"

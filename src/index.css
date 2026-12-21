@@ -101,3 +101,58 @@
     @apply h-px w-full bg-white/15;
   }
 }
+
+/* Site-wide dark theme. Brand blues and red accents stay intact. */
+html[data-theme='dark'] body {
+  background-color: #111b22;
+  color: #c2cdd3;
+  color-scheme: dark;
+}
+
+html[data-theme='dark'] .bg-white {
+  background-color: #152129;
+}
+
+html[data-theme='dark'] .bg-offwhite {
+  background-color: #1b2931;
+}
+
+html[data-theme='dark'] .bg-lightblue {
+  background-color: #263740;
+}
+
+html[data-theme='dark'] .text-navy {
+  color: #edf3f6;
+}
+
+html[data-theme='dark'] .text-slate {
+  color: #aebbc2;
+}
+
+html[data-theme='dark'] .border-lightblue,
+html[data-theme='dark'] .divide-lightblue > :not([hidden]) ~ :not([hidden]) {
+  border-color: #344852;
+}
+
+html[data-theme='dark'] .border-navy {
+  border-color: #60737d;
+}
+
+html[data-theme='dark'] .site-header {
+  background-color: #152129;
+}
+
+html[data-theme='dark'] .theme-toggle {
+  border-color: #3a4d57;
+  background-color: #1b2931;
+  color: #edf3f6;
+}
+
+html[data-theme='dark'] .theme-toggle-icon {
+  background-color: #edf3f6;
+  color: #006f97;
+}
+
+html[data-theme='dark'] .theme-toggle:hover {
+  border-color: #39a9d0;
+}
