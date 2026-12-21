@@ -367,7 +367,17 @@ export const events = [
 // shown as text — see src/components/ClientGrid.jsx and
 // src/assets/clients/README.md.
 export const clients = [
-  { name: 'Hilife', slug: 'hilife' },
+  { name: 'HILIFE JEWELS', slug: 'hi-life-jewels' },
+  { name: 'Hi Life Exhibition', slug: 'hi-life-exhibition' },
+  { name: 'Hyderabad Institute of Excellence', slug: 'hyderabad-institute-of-excellence' },
+  { name: 'Cocoatini', slug: 'cocoatini' },
+  { name: 'Vega Jewellers', slug: 'vega-jewellers' },
+  { name: 'Navtha Silks', slug: 'navtha-silks' },
+  { name: 'Mebaz', slug: 'mebaz' },
+  { name: 'Ratna Sagar Publications', slug: 'ratna-sagar-publications' },
+  { name: 'Gulzar Textiles', slug: 'gulzar-textiles' },
+  { name: 'Hi Life Brides', slug: 'hi-life-brides' },
+  { name: 'DRS International School', slug: 'drs-international' },
   { name: 'Bajaj', slug: 'bajaj' },
   { name: 'Manepally', slug: 'manepally' },
   { name: 'Neeru’s', slug: 'neerus' },

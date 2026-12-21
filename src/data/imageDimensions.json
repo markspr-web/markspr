@@ -51,10 +51,6 @@
     "width": 400,
     "height": 400
   },
-  "../assets/clients/hilife.png": {
-    "width": 328,
-    "height": 220
-  },
   "../assets/clients/bajaj.png": {
     "width": 550,
     "height": 220
@@ -494,5 +490,45 @@
   "../assets/events/hi-life-jewels.jpeg": {
     "width": 1600,
     "height": 1066
+  },
+  "../assets/clients/hi-life-jewels.png": {
+    "width": 791,
+    "height": 221
+  },
+  "../assets/clients/hi-life-exhibition.png": {
+    "width": 1012,
+    "height": 255
+  },
+  "../assets/clients/hi-life-brides.webp": {
+    "width": 991,
+    "height": 665
+  },
+  "../assets/clients/hyderabad-institute-of-excellence.png": {
+    "width": 659,
+    "height": 211
+  },
+  "../assets/clients/cocoatini.png": {
+    "width": 245,
+    "height": 70
+  },
+  "../assets/clients/vega-jewellers.png": {
+    "width": 483,
+    "height": 170
+  },
+  "../assets/clients/navtha-silks.jpg": {
+    "width": 150,
+    "height": 150
+  },
+  "../assets/clients/mebaz.png": {
+    "width": 704,
+    "height": 300
+  },
+  "../assets/clients/ratna-sagar-publications.png": {
+    "width": 448,
+    "height": 57
+  },
+  "../assets/clients/drs-international.webp": {
+    "width": 768,
+    "height": 392
   }
 }
